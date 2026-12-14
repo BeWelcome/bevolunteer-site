@@ -1,0 +1,57 @@
+/* BeWelcome brand tokens, from "BeWelcome Branding Guidelines" (2025, pages 5-8 and 13).
+   Copy this file and ./fonts next to the page; font URLs are relative to this file. */
+
+@font-face { font-family: "Signika"; font-style: normal; font-display: swap; font-weight: 300 700;
+  src: url("fonts/signika-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Signika"; font-style: normal; font-display: swap; font-weight: 300 700;
+  src: url("fonts/signika-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Noto Sans"; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url("fonts/noto-sans-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Noto Sans"; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url("fonts/noto-sans-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Noto Sans"; font-style: italic; font-display: swap; font-weight: 100 900;
+  src: url("fonts/noto-sans-latin-wght-italic.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+:root {
+  /* Oranges: warmth. Accent and calls to action only, never the foundation. */
+  --bw-orange: #F37000;        /* BW Orange: the logo, primary buttons, key highlights */
+  --bw-orange-hover: #FF8A26;  /* hover state of orange buttons */
+  --bw-orange-light: #F8951D;
+  --bw-orange-muted: #E3772E;
+  --bw-cream: #FDF3D1;         /* warm tone: cards, inviting sections, alternative to white */
+
+  /* Blues: trust and calm. The visual foundation: navigation, headings, info sections. */
+  --bw-blue-dark: #153B74;        /* headings, dark bands, footer */
+  --bw-blue-interactive: #1F4F9A; /* links, secondary buttons */
+  --bw-blue-dusty: #536B97;
+  --bw-blue-bright: #156FEB;
+  --bw-blue-soft: #3781EB;
+
+  /* Neutrals: readable foundation. */
+  --bw-black: #222529;     /* headline black, body text */
+  --bw-grey-dark: #323232;
+  --bw-grey-medium: #6E757C; /* secondary text (passes AA on white) */
+  --bw-grey-neutral: #AEB5BC; /* borders, dividers only, never text */
+  --bw-grey-dove: #E5E5E5;
+  --bw-grey-mist: #F7F7F7;
+  --bw-white: #FFFFFF;
+
+  /* Utility (feedback and status). */
+  --bw-green-hosting: #7DB93B;
+  --bw-green-positive: #3EA34B;
+  --bw-red-negative: #D42422;
+  --bw-red-alert: #CB444A;
+  --bw-maroon: #692326;
+  --bw-pink: #F3D8DA;
+
+  /* BeVolunteer (the association). Its logo only, never next to the BeWelcome logo. */
+  --bv-blue: #4A93CF;
+
+  --bw-font-display: "Signika", "Noto Sans", system-ui, sans-serif; /* headings, never all caps */
+  --bw-font-body: "Noto Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

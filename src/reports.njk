@@ -1,0 +1,23 @@
+---
+title: Reports
+permalink: /reports/
+lead: For transparency BeVolunteer publishes its annual reports, accounts, budgets and the minutes of every Board meeting.
+---
+<p class="scroll"><a href="#annual">Annual reports</a> · <a href="#financial">Financial statements</a> · <a href="#budgets">Budgets</a> · <a href="#board-minutes">Board minutes</a> · <a href="/general-assembly/">General Assembly minutes</a></p>
+
+<h2 id="annual">Annual reports</h2>
+<p>The Board presents a report on the year's work, results and problems to every General Assembly.</p>
+{% set docs = documents.annual_reports %}{% set label = "Annual report" %}{% include "doclist.njk" %}
+
+<h2 id="financial">Financial statements</h2>
+<p>The Treasurer manages the money of the association under the supervision of the Executive, keeps the accounts and reports to the Board. The General Assembly approves each statement.</p>
+{% set docs = documents.financial_statements %}{% set label = "Financial statement" %}{% include "doclist.njk" %}
+
+<h2 id="budgets">Budgets</h2>
+{% set docs = documents.budgets %}{% set label = "Budget" %}{% include "doclist.njk" %}
+<h3>Budget compared with the accounts</h3>
+{% set docs = documents.comparisons %}{% set label = "Comparison" %}{% include "doclist.njk" %}
+
+<h2 id="board-minutes">Board meeting minutes</h2>
+<p>Minutes since 2025. Older minutes were on the BeWelcome wiki, which is offline.</p>
+{% set docs = documents.bod_minutes %}{% set label = "Board meeting" %}{% include "doclist.njk" %}

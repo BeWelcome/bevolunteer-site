@@ -1,0 +1,15 @@
+---
+pagination:
+  data: redirects
+  size: 1
+  alias: r
+permalink: "{{ r.from }}"
+layout: false
+eleventyExcludeFromCollections: true
+redirects:
+  - { from: /reports/annual-reports/, to: /reports/#annual }
+  - { from: /reports/financial-reports/, to: /reports/#financial }
+  - { from: /about-bevolunteer/, to: / }
+  - { from: /budget-reports/, to: /reports/#budgets }
+---
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><meta http-equiv="refresh" content="0; url={{ r.to }}"><link rel="canonical" href="{{ r.to }}"></head><body><p>This page moved to <a href="{{ r.to }}">{{ r.to }}</a>.</p></body></html>

@@ -1,0 +1,105 @@
+/* BeVolunteer site, following the BeWelcome Branding Guidelines (2025). Colours and fonts in tokens.css.
+   Blue and neutral foundation, cream for warm areas, BW Orange only for the main action. */
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px}
+body{margin:0;background:var(--bw-white);color:var(--bw-black);font:17px/1.65 var(--bw-font-body);overflow-x:clip}
+img{max-width:100%;height:auto}
+a{color:var(--bw-blue-interactive);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--bw-blue-bright);outline-offset:2px;border-radius:3px}
+h1,h2,h3{font-family:var(--bw-font-display);color:var(--bw-blue-dark);line-height:1.15;font-weight:700}
+h1{font-size:clamp(32px,5vw,48px);margin:0 0 16px}
+h2{font-size:clamp(24px,3vw,32px);font-weight:600;margin:40px 0 12px}
+h3{font-size:20px;font-weight:600;margin:28px 0 8px}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--bw-white);padding:8px 12px;z-index:9}
+.skip:focus{left:8px}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+
+/* Header: white, BeVolunteer logo in BV Blue, navigation in dark blue */
+.top{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:24px;background:var(--bw-white);border-bottom:1px solid var(--bw-grey-dove);padding:10px max(5vw,16px)}
+.brand{flex:none;display:block;padding:4px 0;line-height:0}
+.brand img{width:150px}
+.top nav{display:flex;gap:2px;margin-left:auto;align-items:center}
+.top nav a{color:var(--bw-blue-dark);font:500 16px/1 var(--bw-font-display);text-decoration:none;padding:12px 11px;border-radius:6px;white-space:nowrap}
+.top nav a:hover{background:var(--bw-grey-mist)}
+.top nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--bw-orange);border-radius:0}
+.top nav a.cta{background:var(--bw-orange);color:var(--bw-black);font-weight:600;margin-left:8px;border-radius:8px}
+.top nav a.cta:hover{background:var(--bw-orange-hover)}
+@media(max-width:1000px){.top{flex-wrap:wrap;gap:2px}.top nav{margin-left:-11px;width:calc(100% + 11px)}}
+
+/* Content pages */
+.page article{max-width:760px;margin:0 auto}
+.lead{font-size:20px;color:var(--bw-grey-medium)}
+.page table{border-collapse:collapse;width:100%;margin:12px 0}
+.page td,.page th{border-bottom:1px solid var(--bw-grey-dove);padding:8px 10px 8px 0;text-align:left;vertical-align:top}
+.page th{font-family:var(--bw-font-display);color:var(--bw-blue-dark);font-weight:600}
+blockquote{margin:16px 0;padding:8px 18px;border-left:4px solid var(--bw-orange);background:var(--bw-cream);border-radius:0 8px 8px 0}
+
+/* Buttons: orange carries dark text (white on orange fails contrast) */
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:8px;background:var(--bw-orange);color:var(--bw-black);font:600 18px/1.1 var(--bw-font-display);text-decoration:none}
+.btn:hover{background:var(--bw-orange-hover)}
+.btn.ghost{background:transparent;color:var(--bw-blue-dark);box-shadow:inset 0 0 0 2px var(--bw-blue-dark)}
+.btn.ghost:hover{background:var(--bw-white)}
+
+/* Hero: cream, warm, with two snapshots from the early years */
+.hero{background:var(--bw-cream);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;overflow:hidden}
+.hero h1{font-size:clamp(36px,6vw,60px);line-height:1.05;margin:0 0 20px}
+.hero p{font-size:19px;max-width:34em;margin:0}
+.snaps{position:relative;min-height:400px}
+.snaps .polaroid{position:absolute;width:min(58%,290px)}
+.snaps .polaroid:first-child{top:0;left:0;transform:rotate(-4deg)}
+.snaps .polaroid:last-child{bottom:0;right:0;transform:rotate(3deg)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.snaps{min-height:300px}}
+
+/* Facts */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:28px;max-width:1240px;margin:0 auto}
+.facts div{border-top:4px solid var(--bw-orange);padding-top:14px}
+.facts b{display:block;font:700 clamp(32px,4vw,44px)/1 var(--bw-font-display);color:var(--bw-blue-dark);margin-bottom:6px}
+.facts span{color:var(--bw-grey-medium)}
+.src{max-width:1240px;margin:18px auto 0;color:var(--bw-grey-medium);font-size:14px}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;max-width:1240px;margin:0 auto}
+.split>div{background:var(--bw-white);border:1px solid var(--bw-grey-dove);border-radius:12px;padding:24px 26px}
+.split h2{margin-top:0;font-size:24px}
+.soft{background:var(--bw-grey-mist)}
+
+/* Document lists */
+.doclist{list-style:none;padding:0;margin:0;columns:2 220px;column-gap:32px}
+.doclist li{break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--bw-grey-dove)}
+.tag{font-size:13px;padding:2px 9px;border-radius:99px;background:var(--bw-cream);color:var(--bw-blue-dark);margin-left:6px;white-space:nowrap}
+.gone{color:var(--bw-grey-medium)}
+
+/* Footer: dark blue */
+.foot{background:var(--bw-blue-dark);color:var(--bw-white);font-size:15px}
+.foot a{color:var(--bw-cream)}
+.foot-logo{width:150px;margin-bottom:12px}
+.foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;max-width:1240px;margin:0 auto}
+
+/* Retro: the photo album of twenty years, on cream paper */
+.retro{background-color:var(--bw-cream);background-image:radial-gradient(rgb(21 59 116/.07) 1px,transparent 1px);background-size:7px 7px}
+.retro-head{display:flex;align-items:end;justify-content:space-between;gap:16px;max-width:1240px;margin:0 auto 8px}
+.retro h2{margin:0}
+.arrows{display:flex;gap:8px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:2px solid var(--bw-blue-dark);background:var(--bw-white);color:var(--bw-blue-dark);font:600 24px/1 var(--bw-font-display);cursor:pointer}
+.arrows button:hover{background:var(--bw-blue-dark);color:var(--bw-white)}
+.reel{list-style:none;margin:0 auto;padding:28px 4px 20px;display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;max-width:1240px;align-items:start}
+.reel li{flex:none;width:min(78vw,270px);scroll-snap-align:start}
+.reel h3{margin:4px 0 6px;font-size:19px}
+.reel p{margin:0;font-size:15px;color:var(--bw-grey-dark)}
+.reel .when{font:600 15px/1.3 var(--bw-font-display);color:var(--bw-blue-interactive)}
+.polaroid{margin:0 0 14px;background:var(--bw-white);padding:10px 10px 8px;box-shadow:0 1px 2px rgb(0 0 0/.14),0 12px 20px -10px rgb(21 59 116/.4);transform:rotate(-1.6deg)}
+.reel li:nth-child(even) .polaroid{transform:rotate(1.4deg)}
+.polaroid img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;filter:sepia(.2) saturate(.92)}
+.polaroid figcaption{font:300 17px/1.25 var(--bw-font-display);color:var(--bw-grey-dark);padding-top:8px;text-align:center}
+.card{display:grid;place-items:center;aspect-ratio:250/236;background:repeating-linear-gradient(var(--bw-white) 0 27px,#DCE6F4 27px 28px);border-top:6px solid var(--bw-orange)}
+.card span{font:700 64px/1 var(--bw-font-display);color:var(--bw-blue-dark)}
+.more{max-width:1240px;margin:8px auto 0}
+.page figure{margin:24px 0;background:var(--bw-white);padding:10px 10px 8px;box-shadow:0 1px 2px rgb(0 0 0/.14),0 12px 20px -10px rgb(21 59 116/.4);max-width:520px}
+.page figure img{display:block;width:100%;filter:sepia(.15)}
+.page figcaption{font:300 17px/1.25 var(--bw-font-display);color:var(--bw-grey-dark);padding-top:6px;text-align:center}
+.page figure.plain{box-shadow:none;padding:24px;border:1px solid var(--bw-grey-dove);border-radius:12px}
+.page figure.plain img{filter:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.preview-note{margin:0;padding:8px max(5vw,16px);background:var(--bw-blue-dark);color:var(--bw-white);font-size:14px;text-align:center}
+.preview-note a{color:var(--bw-cream)}

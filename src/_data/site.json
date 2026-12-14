@@ -1,0 +1,28 @@
+{
+  "name": "BeVolunteer",
+  "tagline": "The non-profit association running BeWelcome.org",
+  "url": "https://bevolunteer.org",
+  "repo": "https://github.com/BeWelcome/bevolunteer-site",
+  "contact": "bod.bevolunteer@proton.me",
+  "media": "media@bewelcome.org",
+  "nav": [
+    { "title": "About", "url": "/" },
+    { "title": "Concept", "url": "/about-bevolunteer/concept/" },
+    { "title": "History", "url": "/about-bevolunteer/history/" },
+    { "title": "Board", "url": "/about-bevolunteer/board-of-directors/" },
+    { "title": "General Assembly", "url": "/general-assembly/" },
+    { "title": "Reports", "url": "/reports/" },
+    { "title": "Join", "url": "/become-a-member/" },
+    { "title": "Donate", "url": "/donate/" },
+    { "title": "Contact", "url": "/contact-us/" }
+  ],
+  "legal": {
+    "name": "Association BeVolunteer",
+    "form": "Association déclarée (French law of 1 July 1901)",
+    "seat": "19 rue de Paris, 35500 Vitré, France",
+    "rna": "W353003546",
+    "siren": "505 301 150",
+    "siret": "505 301 150 00015",
+    "declared": "2007"
+  }
+}

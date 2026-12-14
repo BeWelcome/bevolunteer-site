@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.name }}</title>
+<meta name="claude:search" content="Website of BeVolunteer, the non-profit association that runs the BeWelcome hospitality exchange: who it is, how it is governed, its reports and how to join or donate. Cream and blue pages in the BeWelcome brand style with a photo timeline and a document archive.">
+<meta name="description" content="{{ description or site.tagline }}">
+<meta name="theme-color" content="#153B74">
+{% if preview %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<link rel="icon" href="/assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/signika-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% if preview %}<p class="preview-note">Preview of the new bevolunteer.org, for review. The live site is still <a href="https://bevolunteer.org">bevolunteer.org</a>. Feedback welcome on <a href="{{ site.repo }}/issues">GitHub</a>.</p>{% endif %}
+<header class="top">
+  <a class="brand" href="/" aria-label="BeVolunteer, home"><img src="/assets/logo/bevolunteer-logo-blue.svg" alt="BeVolunteer" width="150" height="55"></a>
+  <nav class="scroll" aria-label="Main">
+    {%- for item in site.nav %}
+    <a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}{% if item.url == "/donate/" %} class="cta"{% endif %}>{{ item.title }}</a>
+    {%- endfor %}
+  </nav>
+</header>
+<div id="main">
+{% if layout_hero %}{{ content | safe }}{% else %}
+<main class="band page">
+  <article>
+    <h1>{{ title }}</h1>
+    {% if lead %}<p class="lead">{{ lead }}</p>{% endif %}
+    {{ content | safe }}
+  </article>
+</main>
+{% endif %}
+</div>
+<footer class="band foot">
+  <div class="cols">
+    <div>
+      <img src="/assets/logo/bevolunteer-logo-white.svg" alt="BeVolunteer" width="150" height="55" class="foot-logo">
+      <p><strong>{{ site.legal.name }}</strong><br>{{ site.legal.form }}<br>{{ site.legal.seat }}</p>
+      <p>RNA {{ site.legal.rna }} · SIREN {{ site.legal.siren }}</p>
+    </div>
+    <div>
+      <p>BeVolunteer runs <a href="https://www.bewelcome.org">BeWelcome.org</a>, the free hospitality exchange.</p>
+      <p><a href="/contact-us/">Contact</a><br><a href="/media/">Media and press</a><br><a href="/disclaimer/">Legal notice</a></p>
+    </div>
+    <div>
+      <p>Something wrong or missing on this page?<br><a href="{{ site.repo }}/edit/main/{{ page.inputPath | replace('./', '') }}">Suggest a change on GitHub</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

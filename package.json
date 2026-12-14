@@ -1,0 +1,14 @@
+{
+  "name": "bevolunteer-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "import-wordpress": "node tools/import-wordpress.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.2",
+    "turndown": "7.2.0"
+  }
+}
