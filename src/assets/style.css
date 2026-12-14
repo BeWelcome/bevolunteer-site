@@ -49,7 +49,7 @@ blockquote{margin:16px 0;padding:8px 18px;border-left:4px solid var(--bw-orange)
 .hero p{font-size:19px;max-width:34em;margin:0}
 .snaps{position:relative;min-height:400px}
 .snaps .polaroid{position:absolute;width:min(58%,290px)}
-.snaps .polaroid:first-child{top:0;left:0;transform:rotate(-4deg)}
+.snaps .polaroid:first-child{top:0;left:0;transform:rotate(-4deg);z-index:1}
 .snaps .polaroid:last-child{bottom:0;right:0;transform:rotate(3deg)}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.snaps{min-height:300px}}
 
