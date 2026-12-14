@@ -19,6 +19,12 @@ For media inquiries, please write to [{{ site.media }}](mailto:{{ site.media }})
 
 Download the [official logo pack (SVG, EPS and PNG, in orange, black and white)](/files/brand/BW-logos-2025.zip). Please use the logo as provided: the icon and the word stay together on one line, in orange, black or white, without effects. For the full brand guidelines, write to [{{ site.media }}](mailto:{{ site.media }}).
 
+The icon on its own is only for small square spaces, such as a profile picture or an app icon:
+
+<figure class="plain"><img src="/files/brand/bewelcome-icon-orange.svg" alt="BeWelcome icon" width="120" height="140"></figure>
+
+Download the icon as [SVG](/files/brand/bewelcome-icon-orange.svg) or [JPG](/assets/img/BeWelcome-icon-2025-official.jpg).
+
 ## Photos
 
 You are welcome to use our pictures with your article about BeWelcome. Please credit them "Copyright: BeWelcome".
