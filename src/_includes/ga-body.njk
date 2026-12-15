@@ -1,0 +1,9 @@
+{% set T = i18n[lang] %}
+<p>{{ T.ga_p | fill({ board: [T.board_l, "/about-bevolunteer/board-of-directors/"], fs: [T.fsl, "/reports/#financial"] }, lang) | safe }}</p>
+
+<figure><img src="/assets/img/Bw4.jpg" alt="{{ T.ga_i1 }}" loading="lazy"><figcaption>{{ T.cap2 }}</figcaption></figure>
+
+<h2>{{ T.minutes }}</h2>
+{% set docs = documents.general_assemblies %}{% set label = "" %}{% include "doclist.njk" %}
+
+<figure><img src="/assets/img/375863_436296356427083_266895614_n.jpg" alt="{{ T.ga_i2 }}" loading="lazy"><figcaption>{{ T.ga_c2 }}</figcaption></figure>

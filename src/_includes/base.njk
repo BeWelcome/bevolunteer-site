@@ -1,13 +1,17 @@
+{%- set T = i18n[lang] -%}
+{%- set path = page.url | stripLang -%}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ lang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.name }}</title>
-<meta name="claude:search" content="Website of BeVolunteer, the non-profit association that runs the BeWelcome hospitality exchange: who it is, how it is governed, its reports and how to join or donate. Cream and blue pages in the BeWelcome brand style with a photo timeline and a document archive.">
-<meta name="description" content="{{ description or site.tagline }}">
+<meta name="claude:search" content="Website of BeVolunteer, the non-profit association that runs the BeWelcome hospitality exchange: who it is, how it is governed, its reports and how to join or donate. Blue and white pages, in English, French, Spanish and German, in the BeWelcome brand style with a photo timeline and a document archive.">
+<meta name="description" content="{{ description or lead or T.hero }}">
 <meta name="theme-color" content="#153B74">
 {% if preview %}<meta name="robots" content="noindex, nofollow">{% endif %}
+{% if path | isTranslated %}{% for l in langs %}<link rel="alternate" hreflang="{{ l }}" href="{{ site.url }}{{ path | loc(l) }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ path }}">{% endif %}
 <link rel="icon" href="/assets/logo/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/signika-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -15,40 +19,46 @@
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-{% if preview %}<p class="preview-note">Preview of the new bevolunteer.org, for review. The live site is still <a href="https://bevolunteer.org">bevolunteer.org</a>. Feedback welcome on <a href="{{ site.repo }}/issues">GitHub</a>.</p>{% endif %}
+<a class="skip" href="#main">{{ T.skip }}</a>
+{% if preview %}<aside class="preview-note" aria-label="Preview">{{ T.preview }} <a href="https://bevolunteer.org">bevolunteer.org</a>. {{ T.feedback }} <a href="{{ site.repo }}/issues">GitHub</a>.{% if T.draft %} <strong>{{ T.draft }}</strong>{% endif %}</aside>{% endif %}
 <header class="top">
-  <a class="brand" href="/" aria-label="BeVolunteer, home"><img src="/assets/logo/bevolunteer-logo-blue.svg" alt="BeVolunteer" width="150" height="55"></a>
-  <nav class="scroll" aria-label="Main">
+  <a class="brand" href="{{ '/' | loc(lang) }}" aria-label="{{ T.home }}"><img src="/assets/logo/bevolunteer-logo-blue.svg" alt="BeVolunteer" width="150" height="55"></a>
+  <nav class="scroll" aria-label="{{ T.menu }}">
     {%- for item in site.nav %}
-    <a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}{% if item.url == "/donate/" %} class="cta"{% endif %}>{{ item.title }}</a>
+    <a href="{{ item.url | loc(lang) }}"{% if T.english and not (item.url | isTranslated) %} hreflang="en" title="{{ T.english }}"{% endif %}{% if item.url == path %} aria-current="page"{% endif %}{% if item.url == "/donate/" %} class="cta"{% endif %}>{{ T[item.key] }}</a>
+    {%- endfor %}
+  </nav>
+  <nav class="langs" aria-label="{{ T.languages }}">
+    {%- for l in langs %}
+    <a href="{{ (path if (l == "en" or (path | isTranslated)) else "/") | loc(l) }}" hreflang="{{ l }}" lang="{{ l }}"{% if l == lang %} aria-current="true"{% endif %}>{{ i18n[l].name }}</a>
     {%- endfor %}
   </nav>
 </header>
-<div id="main">
+<main id="main">
 {% if layout_hero %}{{ content | safe }}{% else %}
-<main class="band page">
+<div class="band page">
   <article>
     <h1>{{ title }}</h1>
     {% if lead %}<p class="lead">{{ lead }}</p>{% endif %}
     {{ content | safe }}
   </article>
-</main>
-{% endif %}
 </div>
+{% endif %}
+</main>
+
 <footer class="band foot">
   <div class="cols">
     <div>
       <img src="/assets/logo/bevolunteer-logo-white.svg" alt="BeVolunteer" width="150" height="55" class="foot-logo">
-      <p><strong>{{ site.legal.name }}</strong><br>{{ site.legal.form }}<br>{{ site.legal.seat }}</p>
+      <p><strong>{{ site.legal.name }}</strong><br><a href="{{ '/' | loc(lang) }}">bevolunteer.org</a><br>{{ site.legal.form }}<br>{{ site.legal.seat }}</p>
       <p>RNA {{ site.legal.rna }} · SIREN {{ site.legal.siren }}</p>
     </div>
     <div>
-      <p>BeVolunteer runs <a href="https://www.bewelcome.org">BeWelcome.org</a>, the free hospitality exchange.</p>
-      <p><a href="/contact-us/">Contact</a><br><a href="/media/">Media and press</a><br><a href="/disclaimer/">Legal notice</a></p>
+      <p>{{ T.foot_runs }} <a href="https://www.bewelcome.org">BeWelcome.org</a>, {{ T.foot_free }}</p>
+      <p><a href="{{ '/contact-us/' | loc(lang) }}">{{ T.nav_contact }}</a><br><a href="{{ '/media/' | loc(lang) }}">{{ T.press }}</a><br><a href="{{ '/disclaimer/' | loc(lang) }}">{{ T.legal }}</a></p>
     </div>
     <div>
-      <p>Something wrong or missing on this page?<br><a href="{{ site.repo }}/edit/main/{{ page.inputPath | replace('./', '') }}">Suggest a change on GitHub</a></p>
+      <p>{{ T.wrong }}<br><a href="{{ site.repo }}/edit/main/{{ page.inputPath | replace('./', '') }}">{{ T.suggest }}</a></p>
     </div>
   </div>
 </footer>

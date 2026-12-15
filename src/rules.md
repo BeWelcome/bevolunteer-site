@@ -7,7 +7,7 @@ imported: 2019-09-13
 
 Download PDF: [Rules of BeVolunteer, Version 7, 11/2018](https://bevolunteer.org/wp-content/uploads/2018/11/Rules-of-BeVolunteer-draft-v4GA.pdf)
 
-### 1.0 Introduction
+## 1.0 Introduction
 
 BeVolunteer (BV) is the association that manages BeWelcome. BV is a voluntary association, registered in France according to the French law of July 1, 1901 and the decree of August 16, 1901. BV is governed by its Statutes, a copy of which can be found at [/about-bevolunteer/statutes/](/about-bevolunteer/statutes/)
 
@@ -15,11 +15,11 @@ The Statutes are the primary governance document of BeVolunteer, and the Rules e
 
 The Rules define the method of execution of the Statutes and, in any conflict between the Statutes and the Rules, the Statutes will prevail.Any Rules that contradict theStatutes are invalid.
 
-### 2.0 Membership of BeVolunteer
+## 2.0 Membership of BeVolunteer
 
 In accordance with Article 6 of the Statutes, any person contributing to the objectives of BeVolunteer or one of its projects, such as BeWelcome, may apply to become a member of BeVolunteer. Membership ofBeVolunteer is not required to become a BeWelcome volunteer.
 
-#### 2.1 Applications for Membership
+### 2.1 Applications for Membership
 
 In order for a person to become a member of BeVolunteer, the person should normally:
 
@@ -33,7 +33,7 @@ After receiving an application, the BoD should, during its next meeting, decide 
 
 During the first three months of membership, new members cannot vote at a General Assembly or be elected to the Board of Directors. During the first twelve months of membership New Members cannot vote in the General Assembly on Articles 12 \[Modification of the Statutes\] or 13 \[Dissolution\] of the present Statutes.
 
-#### 2.2 Loss of Membership
+### 2.2 Loss of Membership
 
 In accordance with Article 6.5 of the Statutes, membership may end by:
 
@@ -49,13 +49,13 @@ e) exclusion for serious cause. (Examples of ‘serious cause’ can include act
 
 Exclusion for serious cause is effective immediately upon notification by the Board of Directors. The member concerned has the right of appeal to a subsequent General Assembly, where appeals will be considered as the first item of GA business. If their appeal is successful, the member is reinstated immediately, and regains all their previous rights in BeVolunteer.
 
-#### 2.3 Maintaining Membership
+### 2.3 Maintaining Membership
 
 In accordance with Article 6.3 of the Statutes, in order to maintain Full Membership, continuing contribution to the objectives of BeVolunteer must be made, consisting at least of participating in GA voting or some minimal level of volunteering.
 
 In addition, once a year, before the annual Ordinary General Assembly, Full Members will be asked if they wish to maintain Full Membership with the right to participate in GA votes, suspend their membership, or resign. If no reply is received from the member, and the member does not register for the GA, membership will be suspended. If the same member does not renew membership again next year, the membership may be lost.
 
-#### 2.4 Suspension of Membership
+### 2.4 Suspension of Membership
 
 At any time, members can voluntarily suspend their membership by simple notification to the Board of Directors in writing, including by electronic means. The suspension takes effect immediately.
 
@@ -65,11 +65,11 @@ Membership can also be suspended by the BoD or GA, if the conditions in Section 
 
 Members on suspension, whether voluntary or imposed, have no voting rights in BeVolunteer; are not counted when calculating any quorum; and cannot be elected to the BoD.
 
-#### 2.5 Re-Application
+### 2.5 Re-Application
 
 In accordance with Article 6.4 of the Statutes, where a membership has been lost because a voluntary suspension was neither lifted nor renewed, the person concerned may apply again for membership, under a simplified process. In this case, the requirements for a minimum level of volunteering and to state the reasons for wanting membership will be waived. The applicant needs only to send a written request to the BoD. In their next meeting the BoD should decide whether to approve or reject the re-application. In case of rejection the same procedure will be followed as in 2.1 Applications for Membership and the appeals process is as set out in 2.6 Appeals.
 
-#### 2.6 Appeals
+### 2.6 Appeals
 
 Applicants and members have the right to appeal decisions concerning their membership to the General Assembly (GA). Any such appeals should be made in writing to the Secretary of BeVolunteer.
 
@@ -77,7 +77,7 @@ Appeals to the General Assembly for refusal, suspension, or loss of membership w
 
 Any GA decisions on appeals become effective immediately. Membership first granted under appeal begins upon approval by the GA.
 
-### 3.0 General Assemblies
+## 3.0 General Assemblies
 
 The General Assembly (GA) is the supreme organ of BeVolunteer. BV holds an Ordinary General Assembly at least once a year and may, under certain circumstances, hold an Emergency General Assembly (see Article 9.4 of the Statutes). GAs are open to all members of BV and, whenever possible, members of BeWelcome, though only BV Full Members (as defined in Article 6.2 of the Statutes) can vote.
 
@@ -89,7 +89,7 @@ The requirements for a quorum and the voting majority needed to make decisions a
 
 The outgoing BoD will appoint one of their number to take meeting minutes. These must be validated by the next BoD and published at the latest one month after the General Assembly.
 
-### 4.0 Board of Directors
+## 4.0 Board of Directors
 
 The Board of Directors \[BoD\] is the executive organ of BeVolunteer. The activities of BeVolunteer, and any projects such as BeWelcome, are managed by the BoD. The Board of Directors is elected annually by the General Assembly, from among the members of BeVolunteer, to serve until the next BoD is elected by the GA.
 
@@ -103,15 +103,15 @@ c) The board meeting minutes have to be approved by at least two board members (
 
 d) The minutes of any Board meetings must be published before the next meeting of the BoD.
 
-### 5.0 BeVolunteer Assets
+## 5.0 BeVolunteer Assets
 
 Certain assets of BeVolunteer, and projects such as BeWelcome, are inalienable.That is to say,they cannot be sold or transferred in any way to another party, except as defined in Article 13 of the Statutes \[Dissolution\]. These same assets cannot be shared with any outside party, except in the case ofspecific limited data having a direct bearing on safety or security.
 
-### 6.0 Changes to These Rules
+## 6.0 Changes to These Rules
 
 The Board of Directors (BoD) are responsible for establishing and agreeing any changes to these Rules. Any changes to the Rules take effect as soon as they are published by the Board of Directors. At the next General Assembly, these changes will be submitted for approval. If neither the changes nor an alternative text are approved, the Rules revert to the most recent versionpreviously approved by a GA.
 
-### Archive:
+## Archive:
 
 -   [Rules and Regulations, Version 6, 10/2017](https://bevolunteer.org/wp-content/uploads/2017/11/Rules_and_Regulations_10-2017_Version-6.pdf)
 -   [Rules and Regulations, Version 5, 10/2016](https://bevolunteer.org/wp-content/uploads/2017/11/Rules_and_Regulations_10-2016_Version-5.pdf)

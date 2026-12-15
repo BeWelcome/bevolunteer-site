@@ -1,0 +1,20 @@
+{% set T = i18n[lang] %}
+<p class="scroll"><a href="#annual">{{ T.ar }}</a> · <a href="#financial">{{ T.fs }}</a> · <a href="#budgets">{{ T.bu }}</a> · <a href="#board-minutes">{{ T.bm }}</a> · <a href="{{ '/general-assembly/' | loc(lang) }}">{{ T.gam }}</a></p>
+
+<h2 id="annual">{{ T.ar }}</h2>
+<p>{{ T.ar_p }}</p>
+{% set docs = documents.annual_reports %}{% set label = T.ar_1 %}{% include "doclist.njk" %}
+
+<h2 id="financial">{{ T.fs }}</h2>
+<p>{{ T.fs_p }}</p>
+{% set docs = documents.financial_statements %}{% set label = T.fs_1 %}{% include "doclist.njk" %}
+
+<h2 id="budgets">{{ T.bu }}</h2>
+{% set docs = documents.budgets %}{% set label = T.bu_1 %}{% include "doclist.njk" %}
+
+<h3>{{ T.cmp }}</h3>
+{% set docs = documents.comparisons %}{% set label = T.cmp_1 %}{% include "doclist.njk" %}
+
+<h2 id="board-minutes">{{ T.bm }}</h2>
+<p>{{ T.bm_p }}</p>
+{% set docs = documents.bod_minutes %}{% set label = T.bm_1 %}{% include "doclist.njk" %}

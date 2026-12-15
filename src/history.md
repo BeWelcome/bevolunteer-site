@@ -43,7 +43,7 @@ HCvol is renamed to BeVolunteer, the non-profit organization dedicated to its ne
 
 The project [BeWelcome](http://www.bewelcome.org/) is launched in a beta phase and the first members start signing up. BeWelcome is the first non-profit travel/ hospitality website based entirely on open source software.
 
-### **May 2007**
+**May 2007**
 
 The first General Assembly, is held in Brussels/ Belgium, after online preparation. On May 5th, 24 volunteers approve the new statutes of BeVolunteer as a French association under the law of 1901. Volunteers enjoy hospitality and developing the BeWelcome project. May 17th, 2007 the statutes of the association are registered at the prefecture of Rennes/ France.
 
@@ -56,13 +56,13 @@ The website Open Couchsurfing is started. Similar to HCvol the idea is to have a
 
 Olivier from Marseille, France, joins BeWelcome as our 1.000th member.
 
-### **October 2007**
+**October 2007**
 
 An interview with Claudia from the BoD in October 2007
 
 An interview with Frank from the BoD in October 2007
 
-### **December 2007**
+**December 2007**
 
 A new version of BeWelcome is online. The forum and search pages show major improvements.
 

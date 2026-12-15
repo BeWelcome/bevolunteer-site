@@ -9,7 +9,8 @@ Each change is a pull request: the build runs on the PR, and the site updates wh
 |---|---|
 | Change the text of a page | `src/<page>.md`, or click "Suggest a change on GitHub" at the bottom of the page |
 | Add an annual report, statement, budget or Board minutes | add the PDF to `files/<year>/` and one line to `src/_data/documents.json` |
-| Change the Board members | `src/board.md` |
+| Change the Board members | `src/board.md`, and the same file in `src/fr`, `src/es` and `src/de` |
+| Change a translated page | `src/<lang>/<page>.md`; menus, home page and labels are in `src/_data/i18n/<lang>.json` |
 | Change the menu, contact address or legal details | `src/_data/site.json` |
 
 ## Run it locally

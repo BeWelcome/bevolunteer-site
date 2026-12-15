@@ -1,10 +1,10 @@
 <section class="band retro" aria-labelledby="years">
   <div class="retro-head">
-    <h2 id="years">Twenty years of welcoming</h2>
-    <div class="arrows"><button type="button" data-dir="-1" aria-label="Earlier">‹</button><button type="button" data-dir="1" aria-label="Later">›</button></div>
+    <h2 id="years">{{ T.years }}</h2>
+    <div class="arrows"><button type="button" data-dir="-1" aria-label="{{ T.earlier }}">‹</button><button type="button" data-dir="1" aria-label="{{ T.later }}">›</button></div>
   </div>
   <ol class="reel" id="reel">
-  {%- for t in timeline %}
+  {%- for t in timelines[lang] %}
     <li>
       {% if t.img %}<figure class="polaroid"><img src="/assets/img/{{ t.img }}" alt="{{ t.caption }}" loading="lazy"><figcaption>{{ t.caption }}</figcaption></figure>
       {% else %}<div class="polaroid card" aria-hidden="true"><span>{{ t.when.slice(-4) }}</span></div>{% endif %}
@@ -14,6 +14,6 @@
     </li>
   {%- endfor %}
   </ol>
-  <p class="more"><a href="/about-bevolunteer/history/">Read the whole history</a></p>
+  <p class="more"><a href="/about-bevolunteer/history/">{{ T.whole }}</a>{% if T.english %} ({{ T.english }}){% endif %}</p>
 </section>
 <script>{const r=document.getElementById('reel');for(const b of document.querySelectorAll('.arrows button'))b.addEventListener('click',()=>r.scrollBy({left:b.dataset.dir*r.clientWidth*0.8,behavior:'smooth'}));r.tabIndex=0;r.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();r.scrollBy({left:(e.key==='ArrowRight'?1:-1)*300,behavior:'smooth'})}})}</script>
