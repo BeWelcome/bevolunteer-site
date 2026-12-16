@@ -20,6 +20,11 @@ Found while importing bevolunteer.org (WordPress) on 2026-12-14. Fill these befo
 - The old Legal notice described Akismet comments; the new site has no comments, cookies or analytics.
 - Annual and financial report pages merged into one Reports page; the old URLs redirect.
 
+## Languages
+
+- English, French, Spanish and German for the main pages. The translations are drafts: a volunteer who speaks the language has to read them before going live. Then empty `draft` in `src/_data/i18n/<lang>.json`.
+- Concept, History, Statutes and Rules are in English only. To translate one, add `src/<lang>/<page>.md` and its URL to `TRANSLATED` in `eleventy.config.js`.
+
 ## Photos
 
 - Kept: 10 photos and logos, now in `src/assets/img/` (3.5 MB), shown as polaroids on the home page timeline and on their pages.
@@ -28,7 +33,7 @@ Found while importing bevolunteer.org (WordPress) on 2026-12-14. Fill these befo
 
 ## Links that no longer work
 
-26 links pointed to the old BeWelcome wiki, which now redirects to the login. They show as "old wiki, offline". If the wiki content still exists in the rox database, the old reports (2006–2011) and GA minutes (2007–2011, 2015–2017) can be exported to PDF and added.
+26 links pointed to the old BeWelcome wiki, which now redirects to the login. They show as "on the BeWelcome wiki, login needed". If the wiki content still exists in the rox database, the old reports (2006–2011) and GA minutes (2007–2011, 2015–2017) can be exported to PDF and added.
 
 ## Before switching DNS
 

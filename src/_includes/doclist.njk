@@ -1,6 +1,7 @@
 <ul class="doclist">
 {%- for d in docs %}
-  <li>{% if d.url %}<a href="{{ d.url }}">{{ label }} {{ d.period or d.name or d.date }}</a>{% else %}<span class="gone">{{ label }} {{ d.period or d.name or d.date }}</span>{% endif %}
-  {%- if d.status %}<span class="tag">{{ d.status }}</span>{% elif not d.url %}<span class="tag">old wiki, offline</span>{% endif %}</li>
+  {%- set name = d.period or (d.name | gaName(T)) or d.date %}
+  <li>{% if d.url %}<a href="{{ d.url }}">{{ label }} {{ name }}</a>{% else %}<span class="gone">{{ label }} {{ name }}</span>{% endif %}
+  {%- if d.status %} <span class="tag">{{ T.status[d.status] or d.status }}</span>{% elif not d.url %} <span class="tag">{{ T.nofile }}</span>{% endif %}</li>
 {%- endfor %}
 </ul>

@@ -1,0 +1,44 @@
+{% set T = i18n[lang] %}
+<section class="band hero">
+  <div>
+    <h1>{{ T.hero }}</h1>
+    <p>{{ T.hero_a }} <a href="https://www.bewelcome.org">BeWelcome.org</a>{{ T.hero_b }}</p>
+    <div class="btns">
+      <a class="btn" href="https://www.bewelcome.org/about/getactive">{{ T.help }}</a>
+      <a class="btn ghost" href="{{ '/donate/' | loc(lang) }}">{{ T.donate }}</a>
+    </div>
+  </div>
+  <div class="snaps">
+    <figure class="polaroid"><img src="/assets/img/GA_2008_Linux.jpg" alt="{{ T.img1 }}" width="300" height="225"><figcaption>{{ T.cap1 }}</figcaption></figure>
+    <figure class="polaroid"><img src="/assets/img/Bw4.jpg" alt="{{ T.img2 }}" width="300" height="225"><figcaption>{{ T.cap2 }}</figcaption></figure>
+  </div>
+</section>
+
+<section class="band">
+  <div class="facts">
+    <div><b>{{ T.f1 }}</b><span>{{ T.f1t }}</span></div>
+    <div><b>{{ T.f2 }}</b><span>{{ T.f2t }}</span></div>
+    <div><b>12</b><span>{{ T.f3t }}</span></div>
+    <div><b>{{ T.f4 }}</b><span>{{ T.f4t }}</span></div>
+  </div>
+  <p class="src">{{ T.src }} <a href="{{ documents.annual_reports[0].url }}">{{ T.src_l }}</a> {{ T.src_e }}</p>
+</section>
+
+{% include "timeline.njk" %}
+
+<section class="band soft">
+  <div class="split">
+    <div>
+      <h2>{{ T.run_h }}</h2>
+      <p>{{ T.run | fill({ ga: [T.ga_l, "/general-assembly/"], board: [T.board_l, "/about-bevolunteer/board-of-directors/"], statutes: [T.statutes_l, "/about-bevolunteer/statutes/"], rules: [T.rules_l, "/about-bevolunteer/statutes/rules-and-regulations/"] }, lang) | safe }}</p>
+    </div>
+    <div>
+      <h2>{{ T.pub_h }}</h2>
+      <p>{{ T.pub | fill({ reports: [T.reports_l, "/reports/"], latest: [T.latest_l + " " + documents.bod_minutes[0].date, documents.bod_minutes[0].url] }, lang) | safe }}</p>
+    </div>
+    <div>
+      <h2>{{ T.inv_h }}</h2>
+      <p>{{ T.inv | fill({ active: [T.active_l, "https://www.bewelcome.org/about/getactive"], join: [T.join_l, "/become-a-member/"] }, lang) | safe }}</p>
+    </div>
+  </div>
+</section>

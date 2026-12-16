@@ -1,5 +1,6 @@
 /* BeVolunteer site, following the BeWelcome Branding Guidelines (2025). Colours and fonts in tokens.css.
-   Blue and neutral foundation, cream for warm areas, BW Orange only for the main action. */
+   Blue and neutral foundation, light blue areas, BW Orange only for Donate and small accents. */
+:root{--bv-blue-light:#EAF2FA}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:96px}
 body{margin:0;background:var(--bw-white);color:var(--bw-black);font:17px/1.65 var(--bw-font-body);overflow-x:clip}
@@ -23,28 +24,34 @@ h3{font-size:20px;font-weight:600;margin:28px 0 8px}
 .top nav{display:flex;gap:2px;margin-left:auto;align-items:center}
 .top nav a{color:var(--bw-blue-dark);font:500 16px/1 var(--bw-font-display);text-decoration:none;padding:12px 11px;border-radius:6px;white-space:nowrap}
 .top nav a:hover{background:var(--bw-grey-mist)}
-.top nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--bw-orange);border-radius:0}
+.top nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--bw-blue-interactive);border-radius:0}
 .top nav a.cta{background:var(--bw-orange);color:var(--bw-black);font-weight:600;margin-left:8px;border-radius:8px}
 .top nav a.cta:hover{background:var(--bw-orange-hover)}
-@media(max-width:1000px){.top{flex-wrap:wrap;gap:2px}.top nav{margin-left:-11px;width:calc(100% + 11px)}}
+.top .langs{order:-1;flex-basis:100%;justify-content:flex-end;margin:0}
+.top .langs a{font-size:14px;padding:8px}
+.top{flex-wrap:wrap;gap:2px 24px}
+@media(max-width:1240px){.top nav.scroll{margin-left:-11px;width:calc(100% + 11px)}}
+@media(max-width:600px){.top .langs{justify-content:flex-start;margin-left:-8px}}
 
 /* Content pages */
 .page article{max-width:760px;margin:0 auto}
 .lead{font-size:20px;color:var(--bw-grey-medium)}
 .page table{border-collapse:collapse;width:100%;margin:12px 0}
+.page td,.page th{overflow-wrap:anywhere}
+@media(max-width:600px){.page table{font-size:15px}}
 .page td,.page th{border-bottom:1px solid var(--bw-grey-dove);padding:8px 10px 8px 0;text-align:left;vertical-align:top}
 .page th{font-family:var(--bw-font-display);color:var(--bw-blue-dark);font-weight:600}
-blockquote{margin:16px 0;padding:8px 18px;border-left:4px solid var(--bw-orange);background:var(--bw-cream);border-radius:0 8px 8px 0}
+blockquote{margin:16px 0;padding:8px 18px;border-left:4px solid var(--bw-orange);background:var(--bv-blue-light);border-radius:0 8px 8px 0}
 
-/* Buttons: orange carries dark text (white on orange fails contrast) */
+/* Buttons: blue with white text. Donate in the menu is orange with dark text (white on orange fails contrast) */
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:8px;background:var(--bw-orange);color:var(--bw-black);font:600 18px/1.1 var(--bw-font-display);text-decoration:none}
-.btn:hover{background:var(--bw-orange-hover)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:8px;background:var(--bw-blue-interactive);color:var(--bw-white);font:600 18px/1.1 var(--bw-font-display);text-decoration:none}
+.btn:hover{background:var(--bw-blue-dark)}
 .btn.ghost{background:transparent;color:var(--bw-blue-dark);box-shadow:inset 0 0 0 2px var(--bw-blue-dark)}
 .btn.ghost:hover{background:var(--bw-white)}
 
-/* Hero: cream, warm, with two snapshots from the early years */
-.hero{background:var(--bw-cream);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;overflow:hidden}
+/* Hero: light blue, with two snapshots from the early years */
+.hero{background:var(--bv-blue-light);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;overflow:hidden}
 .hero h1{font-size:clamp(36px,6vw,60px);line-height:1.05;margin:0 0 20px}
 .hero p{font-size:19px;max-width:34em;margin:0}
 .snaps{position:relative;min-height:400px}
@@ -67,7 +74,7 @@ blockquote{margin:16px 0;padding:8px 18px;border-left:4px solid var(--bw-orange)
 /* Document lists */
 .doclist{list-style:none;padding:0;margin:0;columns:2 220px;column-gap:32px}
 .doclist li{break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--bw-grey-dove)}
-.tag{font-size:13px;padding:2px 9px;border-radius:99px;background:var(--bw-cream);color:var(--bw-blue-dark);margin-left:6px;white-space:nowrap}
+.tag{font-size:13px;padding:2px 9px;border-radius:99px;background:var(--bv-blue-light);color:var(--bw-blue-dark);margin-left:6px;white-space:nowrap}
 .gone{color:var(--bw-grey-medium)}
 
 /* Footer: dark blue */
@@ -76,8 +83,8 @@ blockquote{margin:16px 0;padding:8px 18px;border-left:4px solid var(--bw-orange)
 .foot-logo{width:150px;margin-bottom:12px}
 .foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;max-width:1240px;margin:0 auto}
 
-/* Retro: the photo album of twenty years, on cream paper */
-.retro{background-color:var(--bw-cream);background-image:radial-gradient(rgb(21 59 116/.07) 1px,transparent 1px);background-size:7px 7px}
+/* Retro: the photo album of twenty years, on white */
+.retro{background:var(--bw-white)}
 .retro-head{display:flex;align-items:end;justify-content:space-between;gap:16px;max-width:1240px;margin:0 auto 8px}
 .retro h2{margin:0}
 .arrows{display:flex;gap:8px}
