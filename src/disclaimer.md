@@ -16,4 +16,4 @@ This website is published by the **Association BeVolunteer**, a non-profit assoc
 
 ## Privacy
 
-This website sets no cookies and has no comment form and no analytics. Its fonts are stored on the site itself. GitHub, which hosts the site, keeps standard server logs. See GitHub's privacy statement.
+This website sets no cookies and has no comment form. We count visits with our own Plausible, at analytics.bewelcome.org, which uses no cookies and stores no personal data. Its fonts are stored on the site itself. GitHub, which hosts the site, keeps standard server logs. See GitHub's privacy statement.

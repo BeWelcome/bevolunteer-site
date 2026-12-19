@@ -16,4 +16,4 @@ Este sitio lo publica la **Association BeVolunteer**, asociación sin ánimo de 
 
 ## Privacidad
 
-Este sitio no usa cookies, ni formulario de comentarios, ni herramientas de análisis. Sus tipos de letra están alojados en el propio sitio. GitHub, que aloja el sitio, guarda los registros habituales del servidor. Consulta la declaración de privacidad de GitHub.
+Este sitio no usa cookies ni tiene formulario de comentarios. Contamos las visitas con nuestro propio Plausible, en analytics.bewelcome.org, que no usa cookies ni guarda datos personales. Sus tipos de letra están alojados en el propio sitio. GitHub, que aloja el sitio, guarda los registros habituales del servidor. Consulta la declaración de privacidad de GitHub.

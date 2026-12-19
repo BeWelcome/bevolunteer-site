@@ -16,4 +16,4 @@ Ce site est publié par l'**Association BeVolunteer**, association à but non lu
 
 ## Vie privée
 
-Ce site ne dépose aucun cookie et n'a ni formulaire de commentaire ni outil de statistiques. Ses polices sont hébergées sur le site même. GitHub, qui héberge le site, conserve des journaux de serveur standard. Voir la déclaration de confidentialité de GitHub.
+Ce site ne dépose aucun cookie et n'a pas de formulaire de commentaire. Nous comptons les visites avec notre propre Plausible, sur analytics.bewelcome.org, qui n'utilise aucun cookie et ne conserve aucune donnée personnelle. Ses polices sont hébergées sur le site même. GitHub, qui héberge le site, conserve des journaux de serveur standard. Voir la déclaration de confidentialité de GitHub.
