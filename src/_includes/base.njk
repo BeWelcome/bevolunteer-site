@@ -17,6 +17,12 @@
 <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.css">
 <link rel="stylesheet" href="/assets/style.css">
+{% if not preview %}<!-- Privacy-friendly analytics by Plausible (our own, at analytics.bewelcome.org, no cookies) -->
+<script async src="https://analytics.bewelcome.org/js/pa-38BAGTcwZEAAAMq52KZXu.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>{% endif %}
 </head>
 <body>
 <a class="skip" href="#main">{{ T.skip }}</a>
