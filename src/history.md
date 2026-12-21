@@ -1,7 +1,7 @@
 ---
 title: "History"
 permalink: /about-bevolunteer/history/
-wordpress: https://bevolunteer.org/about-bevolunteer/history/
+wordpress: /about-bevolunteer/history/
 imported: 2020-04-05
 ---
 
@@ -302,6 +302,6 @@ The 12th General Assembly is held in two parts: one online part and a real-life 
 
 ## Archive:
 
-[Old version of history, 06/2017](https://bevolunteer.org/wp-content/uploads/2018/02/History_06-2017_Version2.pdf)
+[Old version of history, 06/2017](/wp-content/uploads/2018/02/History_06-2017_Version2.pdf)
 
-[Old version of history, 02/2014](https://bevolunteer.org/wp-content/uploads/2018/02/History_02-2014_Version1.pdf)
+[Old version of history, 02/2014](/wp-content/uploads/2018/02/History_02-2014_Version1.pdf)

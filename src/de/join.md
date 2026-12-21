@@ -3,7 +3,7 @@ title: "Wie werde ich Mitglied bei BeVolunteer?"
 permalink: /de/become-a-member/
 ---
 
-[Aufnahmeantrag (PDF, auf Englisch)](https://bevolunteer.org/wp-content/uploads/2013/02/BV_application_form.pdf)
+[Aufnahmeantrag (PDF, auf Englisch)](/wp-content/uploads/2013/02/BV_application_form.pdf)
 
 ## Einführung
 
@@ -23,7 +23,7 @@ Um Mitglied von BeVolunteer zu werden, solltest du:
 - einen Aufnahmeantrag schreiben und an den [Vorstand](/de/about-bevolunteer/board-of-directors/) schicken,
 - die [Satzung (auf Englisch)](/about-bevolunteer/statutes/) und die [Geschäftsordnung (auf Englisch)](/about-bevolunteer/statutes/rules-and-regulations/) des Vereins akzeptieren.
 
-Schick den ausgefüllten **[Aufnahmeantrag](https://bevolunteer.org/wp-content/uploads/2013/02/BV_application_form.pdf)** per E-Mail an den [Vorstand](/de/contact-us/). Fülle bitte auch den Teil zu deiner Motivation aus: Warum möchtest du beitreten, wo möchtest du helfen, was erwartest du?
+Schick den ausgefüllten **[Aufnahmeantrag](/wp-content/uploads/2013/02/BV_application_form.pdf)** per E-Mail an den [Vorstand](/de/contact-us/). Fülle bitte auch den Teil zu deiner Motivation aus: Warum möchtest du beitreten, wo möchtest du helfen, was erwartest du?
 
 Der Vorstand nimmt den Antrag dann gemäß der Satzung an oder lehnt ihn ab. Deine Mitgliedschaft wird bestätigt, sobald alle Voraussetzungen erfüllt sind und der Vorstand zugestimmt hat. Du bekommst eine Willkommensnachricht und wirst zunächst „Freundesmitglied“, in den ersten 3 Monaten ohne Stimmrecht, damit du den Verein erst kennenlernen kannst.
 

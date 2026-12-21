@@ -8,9 +8,9 @@ Pour toute demande de presse, écrivez à [{{ site.media }}](mailto:{{ site.medi
 
 ## Communiqués de presse
 
-- **BeWelcome fête ses 10 ans (2017) :** [English](https://bevolunteer.org/wp-content/uploads/2021/07/Press-Release-10th-anniversary_English.pdf), [Français](https://bevolunteer.org/wp-content/uploads/2021/07/communique-de-presse-10eme-anniversaire-de-BeWelcome.pdf), [Español](https://bevolunteer.org/wp-content/uploads/2021/07/Press-Release-10-anniversario_espanol.pdf), [Deutsch](https://bevolunteer.org/wp-content/uploads/2021/07/Pressemitteilung-10ter-Geburtstag_Deutsch.pdf)
-- **100 000 membres sur BeWelcome (2016) :** [English](https://bevolunteer.org/wp-content/uploads/2021/07/BeWelcome-welcomes-its-100.00th-member_final.pdf)
-- **250 000 membres sur BeWelcome (2023) :** [English](https://bevolunteer.org/wp-content/uploads/2023/07/Press-Release-250000-members-Englisch.pdf), [Français](https://bevolunteer.org/wp-content/uploads/2023/07/Press-Release-250000-membres-en-BeWelcome-Francais.pdf)
+- **BeWelcome fête ses 10 ans (2017) :** [English](/wp-content/uploads/2021/07/Press-Release-10th-anniversary_English.pdf), [Français](/wp-content/uploads/2021/07/communique-de-presse-10eme-anniversaire-de-BeWelcome.pdf), [Español](/wp-content/uploads/2021/07/Press-Release-10-anniversario_espanol.pdf), [Deutsch](/wp-content/uploads/2021/07/Pressemitteilung-10ter-Geburtstag_Deutsch.pdf)
+- **100 000 membres sur BeWelcome (2016) :** [English](/wp-content/uploads/2021/07/BeWelcome-welcomes-its-100.00th-member_final.pdf)
+- **250 000 membres sur BeWelcome (2023) :** [English](/wp-content/uploads/2023/07/Press-Release-250000-members-Englisch.pdf), [Français](/wp-content/uploads/2023/07/Press-Release-250000-membres-en-BeWelcome-Francais.pdf)
 
 ## Logo de BeWelcome
 
@@ -30,7 +30,7 @@ Vous pouvez utiliser nos photos pour votre article sur BeWelcome. Merci d'indiqu
 
 ## BeWelcome dans les médias
 
-- [Frau von Heute, juillet 2016](https://bevolunteer.org/wp-content/uploads/2021/07/FRAU-von-Heute-BeWelcome-July2016.pdf)
+- [Frau von Heute, juillet 2016](/wp-content/uploads/2021/07/FRAU-von-Heute-BeWelcome-July2016.pdf)
 
 ## BeWelcome sur les réseaux sociaux
 

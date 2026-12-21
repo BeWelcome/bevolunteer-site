@@ -19,11 +19,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # Until bevolunteer.org points here, the site is served from a sub-folder
-      # (bewelcome.github.io/bevolunteer-site/) as a preview: relative links, banner, noindex.
+      # The live site at bevolunteer.org (custom domain in the repo's Pages settings).
+      # PREVIEW=1 builds the old preview instead: relative links, banner, noindex.
       - run: npx eleventy
-        env:
-          PREVIEW: "1"
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:

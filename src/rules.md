@@ -1,11 +1,11 @@
 ---
 title: "Rules of BeVolunteer"
 permalink: /about-bevolunteer/statutes/rules-and-regulations/
-wordpress: https://bevolunteer.org/about-bevolunteer/statutes/rules-and-regulations/
+wordpress: /about-bevolunteer/statutes/rules-and-regulations/
 imported: 2019-09-13
 ---
 
-Download PDF: [Rules of BeVolunteer, Version 7, 11/2018](https://bevolunteer.org/wp-content/uploads/2018/11/Rules-of-BeVolunteer-draft-v4GA.pdf)
+Download PDF: [Rules of BeVolunteer, Version 7, 11/2018](/wp-content/uploads/2018/11/Rules-of-BeVolunteer-draft-v4GA.pdf)
 
 ## 1.0 Introduction
 
@@ -113,9 +113,9 @@ The Board of Directors (BoD) are responsible for establishing and agreeing any c
 
 ## Archive:
 
--   [Rules and Regulations, Version 6, 10/2017](https://bevolunteer.org/wp-content/uploads/2017/11/Rules_and_Regulations_10-2017_Version-6.pdf)
--   [Rules and Regulations, Version 5, 10/2016](https://bevolunteer.org/wp-content/uploads/2017/11/Rules_and_Regulations_10-2016_Version-5.pdf)
--   [Rules and Regulations, Version 4, 03/2014](https://bevolunteer.org/wp-content/uploads/2017/11/Rules_and_Regulations_03-2014_Version-4.pdf)
--   [Rules and Regulations, Version 3, 11/2011](https://bevolunteer.org/wp-content/uploads/2017/11/Rules_and_Regulations_11-2011_Version-3.pdf)
--   [Rules and Regulations, Version 2, 05/2010](https://bevolunteer.org/wp-content/uploads/2017/11/Rules_and_Regulations_05-2010_Version-2.pdf)
--   [Rules and Regulations, Version 1, 2007](https://bevolunteer.org/wp-content/uploads/2017/11/Rules_and_Regulations_2007_Version-1.pdf)
+-   [Rules and Regulations, Version 6, 10/2017](/wp-content/uploads/2017/11/Rules_and_Regulations_10-2017_Version-6.pdf)
+-   [Rules and Regulations, Version 5, 10/2016](/wp-content/uploads/2017/11/Rules_and_Regulations_10-2016_Version-5.pdf)
+-   [Rules and Regulations, Version 4, 03/2014](/wp-content/uploads/2017/11/Rules_and_Regulations_03-2014_Version-4.pdf)
+-   [Rules and Regulations, Version 3, 11/2011](/wp-content/uploads/2017/11/Rules_and_Regulations_11-2011_Version-3.pdf)
+-   [Rules and Regulations, Version 2, 05/2010](/wp-content/uploads/2017/11/Rules_and_Regulations_05-2010_Version-2.pdf)
+-   [Rules and Regulations, Version 1, 2007](/wp-content/uploads/2017/11/Rules_and_Regulations_2007_Version-1.pdf)

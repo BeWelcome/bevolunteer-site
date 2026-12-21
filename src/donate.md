@@ -1,7 +1,7 @@
 ---
 title: "Why donate?"
 permalink: /donate/
-wordpress: https://bevolunteer.org/donate/
+wordpress: /donate/
 imported: 2022-08-10
 ---
 

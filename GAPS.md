@@ -37,10 +37,10 @@ Found while importing bevolunteer.org (WordPress) on 2026-12-14. Fill these befo
 
 ## Before switching DNS
 
-- [ ] Copy the PDFs from `wp-content/uploads` (228 media files) into `files/` and point `documents.json` at them. Today the links still go to WordPress.
+- [x] Copy the PDFs from `wp-content/uploads`: the 99 the site links to are in `src/wp-content/uploads/` at their old paths, so old links from elsewhere keep working. The other media files (images) were not linked.
 - [x] Self-host the fonts (no Google Fonts request). Update the privacy text if it mentions Google Fonts.
 - [x] Create the repo `BeWelcome/bevolunteer-site` and enable Pages (preview at bewelcome.github.io/bevolunteer-site).
-- [ ] Add `bevolunteer.org` as custom domain (CNAME), then switch DNS in OpenTofu.
+- [x] Add `bevolunteer.org` as custom domain (Pages settings), then switch DNS in OpenTofu (sysadmins-infra).
 - [ ] Retire the WordPress site after one month.
 
 ## Brand (guide received 2026-12-14)

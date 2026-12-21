@@ -1,7 +1,7 @@
 ---
 title: "BeVolunteer concept"
 permalink: /about-bevolunteer/concept/
-wordpress: https://bevolunteer.org/about-bevolunteer/concept/
+wordpress: /about-bevolunteer/concept/
 imported: 2016-04-23
 ---
 
