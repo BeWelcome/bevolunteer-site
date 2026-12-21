@@ -16,4 +16,4 @@ Diese Website wird von der **Association BeVolunteer** herausgegeben, einem geme
 
 ## Datenschutz
 
-Diese Website setzt keine Cookies und hat weder ein Kommentarformular noch Analyse-Werkzeuge. Die Schriften liegen auf der Website selbst. GitHub, wo die Website gehostet wird, führt übliche Server-Protokolle. Siehe die Datenschutzerklärung von GitHub.
+Diese Website setzt keine Cookies und hat kein Kommentarformular. Wir zählen Besuche mit unserem eigenen Plausible auf analytics.bewelcome.org, das keine Cookies verwendet und keine personenbezogenen Daten speichert. Die Schriften liegen auf der Website selbst. GitHub, wo die Website gehostet wird, führt übliche Server-Protokolle. Siehe die Datenschutzerklärung von GitHub.
