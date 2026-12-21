@@ -3,7 +3,7 @@ title: "Comment adhérer à BeVolunteer ?"
 permalink: /fr/become-a-member/
 ---
 
-[Formulaire d'adhésion (PDF, en anglais)](https://bevolunteer.org/wp-content/uploads/2013/02/BV_application_form.pdf)
+[Formulaire d'adhésion (PDF, en anglais)](/wp-content/uploads/2013/02/BV_application_form.pdf)
 
 ## Introduction
 
@@ -23,7 +23,7 @@ Pour devenir membre de BeVolunteer, vous devez :
 - rédiger une demande d'adhésion et l'envoyer au [Conseil d'administration](/fr/about-bevolunteer/board-of-directors/) ;
 - accepter les [statuts (en anglais)](/about-bevolunteer/statutes/) et le [règlement (en anglais)](/about-bevolunteer/statutes/rules-and-regulations/) de l'association.
 
-Envoyez le **[formulaire d'adhésion](https://bevolunteer.org/wp-content/uploads/2013/02/BV_application_form.pdf)** rempli par e-mail au [Conseil](/fr/contact-us/). Remplissez aussi la partie sur votre motivation : pourquoi adhérer, où souhaitez-vous aider, qu'attendez-vous ?
+Envoyez le **[formulaire d'adhésion](/wp-content/uploads/2013/02/BV_application_form.pdf)** rempli par e-mail au [Conseil](/fr/contact-us/). Remplissez aussi la partie sur votre motivation : pourquoi adhérer, où souhaitez-vous aider, qu'attendez-vous ?
 
 Le Conseil approuve ou refuse ensuite votre demande, conformément aux statuts. Votre adhésion est confirmée quand toutes les conditions sont remplies et que le Conseil a donné son accord. Vous recevez alors un message de bienvenue et devenez « membre ami », sans droit de vote pendant les 3 premiers mois, le temps de connaître l'association.
 

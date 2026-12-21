@@ -3,7 +3,7 @@ title: "¿Cómo asociarse a BeVolunteer?"
 permalink: /es/become-a-member/
 ---
 
-[Formulario de solicitud (PDF, en inglés)](https://bevolunteer.org/wp-content/uploads/2013/02/BV_application_form.pdf)
+[Formulario de solicitud (PDF, en inglés)](/wp-content/uploads/2013/02/BV_application_form.pdf)
 
 ## Introducción
 
@@ -23,7 +23,7 @@ Para ser miembro de BeVolunteer debes:
 - escribir una solicitud y enviarla a la [Junta directiva](/es/about-bevolunteer/board-of-directors/);
 - aceptar los [estatutos (en inglés)](/about-bevolunteer/statutes/) y el [reglamento (en inglés)](/about-bevolunteer/statutes/rules-and-regulations/) de la asociación.
 
-Envía el **[formulario de solicitud](https://bevolunteer.org/wp-content/uploads/2013/02/BV_application_form.pdf)** completado por correo electrónico a la [Junta](/es/contact-us/). Rellena también la parte sobre tu motivación: por qué quieres unirte, en qué quieres ayudar y qué esperas.
+Envía el **[formulario de solicitud](/wp-content/uploads/2013/02/BV_application_form.pdf)** completado por correo electrónico a la [Junta](/es/contact-us/). Rellena también la parte sobre tu motivación: por qué quieres unirte, en qué quieres ayudar y qué esperas.
 
 Después, la Junta aprueba o rechaza la solicitud según los estatutos. Tu ingreso se confirma cuando cumples todas las condiciones y la Junta da su aprobación. Recibirás un mensaje de bienvenida y serás «miembro amigo», sin derecho a voto durante los 3 primeros meses, para que conozcas primero la asociación.
 

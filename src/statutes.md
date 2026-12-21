@@ -1,13 +1,13 @@
 ---
 title: "Statutes of the association BeVolunteer"
 permalink: /about-bevolunteer/statutes/
-wordpress: https://bevolunteer.org/about-bevolunteer/statutes/
+wordpress: /about-bevolunteer/statutes/
 imported: 2018-01-18
 ---
 
 **These are the statutes of BeVolunteer approved by the General Assembly on November 22nd, 2017 held in Lille.**
 
-[English and French version of the current statutes](https://bevolunteer.org/wp-content/uploads/2018/01/BeVolunteer-Statutes-11-2017-French-English.pdf)
+[English and French version of the current statutes](/wp-content/uploads/2018/01/BeVolunteer-Statutes-11-2017-French-English.pdf)
 
 ## Article 1: Name and Jurisdiction
 
@@ -339,6 +339,6 @@ Upon dissolution:
 
 ## Archive:
 
-[Old statutes from 2007, English version](https://bevolunteer.org/wp-content/uploads/2018/01/Statutes-BV-2007.pdf)
+[Old statutes from 2007, English version](/wp-content/uploads/2018/01/Statutes-BV-2007.pdf)
 
-[Old statutes from 2007, French version](https://bevolunteer.org/wp-content/uploads/2013/02/BV_statuts.pdf)
+[Old statutes from 2007, French version](/wp-content/uploads/2013/02/BV_statuts.pdf)

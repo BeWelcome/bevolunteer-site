@@ -3,6 +3,7 @@ import path from "node:path";
 // PREVIEW=1 writes relative links ending in index.html, so the built site
 // also works opened from disk or from a sub-folder (the GitHub Pages preview at
 // bewelcome.github.io/bevolunteer-site/). It also shows the preview banner and noindex.
+// The live build (bevolunteer.org) runs without it.
 const LANGS = ["en", "fr", "es", "de"];
 // Pages that exist in every language. To translate another one, add src/<lang>/<page>.md and its URL here.
 const TRANSLATED = ["/", "/about-bevolunteer/board-of-directors/", "/general-assembly/", "/reports/", "/media/", "/become-a-member/", "/donate/", "/contact-us/", "/disclaimer/"];
@@ -11,6 +12,8 @@ const PREVIEW = process.env.PREVIEW === "1";
 export default function (cfg) {
   cfg.addPassthroughCopy("src/assets");
   cfg.addPassthroughCopy("src/files");
+  // The PDFs of the old WordPress site, at their old URLs, so links from elsewhere keep working.
+  cfg.addPassthroughCopy("src/wp-content");
   cfg.addGlobalData("layout", "base.njk");
   cfg.addGlobalData("preview", PREVIEW);
   cfg.addGlobalData("lang", "en");
